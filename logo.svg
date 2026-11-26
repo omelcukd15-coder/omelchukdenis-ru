@@ -1,0 +1,57 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f0f1a"/>
+      <stop offset="100%" stop-color="#1a0f2e"/>
+    </linearGradient>
+    <linearGradient id="stroke1" x1="60" y1="80" x2="200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="stroke2" x1="200" y1="80" x2="340" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="dot" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow1">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow2">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" rx="80" fill="url(#bg)"/>
+
+  <!-- Subtle background glow -->
+  <ellipse cx="150" cy="200" rx="120" ry="100" fill="#6366f1" fill-opacity="0.06"/>
+  <ellipse cx="260" cy="200" rx="100" ry="90" fill="#a855f7" fill-opacity="0.05"/>
+
+  <!-- D letter - thick angular strokes -->
+  <!-- D vertical stroke -->
+  <rect x="72" y="110" width="22" height="180" rx="4" fill="url(#stroke1)" filter="url(#glow1)"/>
+  <!-- D top horizontal -->
+  <rect x="72" y="110" width="90" height="22" rx="4" fill="url(#stroke1)" filter="url(#glow1)"/>
+  <!-- D bottom horizontal -->
+  <rect x="72" y="268" width="90" height="22" rx="4" fill="url(#stroke1)" filter="url(#glow1)"/>
+  <!-- D curve (right arc approximated with angled line) -->
+  <path d="M162 132 C210 132 220 160 220 200 C220 240 210 268 162 268" stroke="url(#stroke1)" stroke-width="22" stroke-linecap="round" fill="none" filter="url(#glow1)"/>
+
+  <!-- Connector slash -->
+  <rect x="228" y="100" width="16" height="200" rx="8" transform="rotate(-12 236 200)" fill="url(#dot)" opacity="0.5"/>
+
+  <!-- O letter -->
+  <!-- O outer border -->
+  <rect x="250" y="110" width="78" height="180" rx="39" fill="none" stroke="url(#stroke2)" stroke-width="22" filter="url(#glow2)"/>
+
+  <!-- Dot accent top right -->
+  <circle cx="350" cy="80" r="10" fill="url(#dot)" filter="url(#glow1)"/>
+  <circle cx="370" cy="100" r="6" fill="#a855f7" opacity="0.6"/>
+  <circle cx="360" cy="60" r="4" fill="#818cf8" opacity="0.4"/>
+</svg>
