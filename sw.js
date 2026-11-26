@@ -1,5 +1,5 @@
 // Service Worker for OmelchukDenis.ru PWA Offline Support
-const CACHE_NAME = 'omelchuk-noir-v3';
+const CACHE_NAME = 'omelchuk-noir-v4';
 
 const PRECACHE_ASSETS = [
   '/',
@@ -8,7 +8,7 @@ const PRECACHE_ASSETS = [
   '/logonovoe.png',
   '/icons/icon-192.svg',
   '/icons/icon-512.svg',
-  '/hero_mountain_noir.jpg'
+  '/hero_mountain_noir.webp'
 ];
 
 // Install Event: Precache static core assets and probe bundled Vite assets
